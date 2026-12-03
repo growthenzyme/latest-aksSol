@@ -11,26 +11,26 @@ const projects = [
   {
     title: "MARBLE POLISHING",
     category: "MARBLE RESTORATION",
-    beforeImage: "/images/before/marble-before.jpg",
-    afterImage: "/images/after/marble-after.jpg",
+    beforeImage: "/images/after/marble-after.jpg",
+    afterImage: "/images/before/marble-before.jpg",
   },
   {
     title: "GRANITE RESTORATION",
     category: "GRANITE CARE",
-    beforeImage: "/images/before/granite-before.jpg",
-    afterImage: "/images/after/granite-after.jpg",
+    beforeImage: "/images/after/granite-after.jpg",
+    afterImage: "/images/before/granite-before.jpg",
   },
   {
     title: "FLOOR RESTORATION",
     category: "SURFACE RESTORATION",
-    beforeImage: "/images/before/floor-before.jpg",
-    afterImage: "/images/after/floor-after.jpg",
+    beforeImage: "/images/after/floor-after.jpg",
+    afterImage: "/images/before/floor-before.jpg",
   },
   {
     title: "STONE POLISHING",
     category: "PROFESSIONAL POLISHING",
-    beforeImage: "/images/before/stone-before.jpg",
-    afterImage: "/images/after/stone-after.jpg",
+    beforeImage: "/images/after/stone-after.jpg",
+    afterImage: "/images/before/stone-before.jpg",
   },
 ];
 
