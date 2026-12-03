@@ -64,19 +64,50 @@ export default function Navbar() {
             </a>
 
             {/* Social */}
-            <div className="flex items-center gap-3 ">
-              <div className="flex h-7 w-7 items-center justify-center rounded-full border border-[#353535] text-xs font-bold text-white transition hover:border-[#dcb735] hover:text-[#dcb735]">
-                IG
-              </div>
+         {/* Social */}
+<div className="flex items-center gap-3">
+  {/* Instagram */}
+  <a
+    href="https://www.instagram.com/akssolutions.bh/?hl=en"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="AKS Solutions on Instagram"
+    className="flex h-7 w-7 items-center justify-center rounded-full border border-[#353535] text-white transition hover:border-[#dcb735] hover:text-[#dcb735]"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+    </svg>
+  </a>
 
-              <div className="flex h-7 w-7 items-center justify-center rounded-full border border-[#353535] text-xs font-bold text-white transition hover:border-[#dcb735] hover:text-[#dcb735]">
-                f
-              </div>
-
-              <div className="flex h-7 w-7 items-center justify-center rounded-full border border-[#353535] text-xs font-bold text-white transition hover:border-[#dcb735] hover:text-[#dcb735]">
-                X
-              </div>
-            </div>
+  {/* Facebook */}
+  <a
+    href="https://www.facebook.com/akssolutions.bh"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="AKS Solutions on Facebook"
+    className="flex h-7 w-7 items-center justify-center rounded-full border border-[#353535] text-white transition hover:border-[#dcb735] hover:text-[#dcb735]"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.1H7.7V13h2.7v8h3.1Z" />
+    </svg>
+  </a>
+</div>
 
           </div>
         </div>
