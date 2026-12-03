@@ -174,12 +174,6 @@ export default function Navbar() {
             </a>
 
             {/* Brand Guide */}
-           <a
-  href="/brand-guide"
-  className="rounded-md border border-[#dcb735] px-5 py-3 font-bold text-[#dcb735] transition hover:bg-[#dcb735] hover:text-white"
->
-  BRAND GUIDE
-</a>
 
             {/* Quote */}
             <button className="rounded-md bg-[#5fba28] px-7 py-3 font-bold text-white transition hover:bg-[#4da51c]">
@@ -192,12 +186,12 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
     
 <div className="flex items-center gap-3 lg:hidden">
-  <a
+  {/* <a
   href="/brand-guide"
   className="rounded-md border border-[#dcb735] px-3 py-2 text-[9px] font-bold text-[#dcb735] transition hover:bg-[#dcb735] hover:text-white"
 >
   BRAND GUIDE
-</a>
+</a> */}
 
   <button
     onClick={() => setIsMenuOpen(!isMenuOpen)}
