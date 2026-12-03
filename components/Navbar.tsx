@@ -17,27 +17,7 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <>
-    
-      {/* Announcement Bar */}
-    {/* <div className="bg-[#111111] border-b border-[#252525]">
-  <div className="mx-auto flex h-[80px] lg:h-[40px] max-w-[1400px] items-center justify-center gap-1 px-6 text-[14px] lg:text-[12px] flex-col sm:flex-row">
-
-    <div className="flex items-center gap-1">
-      <span className="font-semibold text-white">
-        Currently viewing:
-      </span>
-
-      <span className="font-bold text-[#dcb735]">
-        AKS SOLUTIONS WEBSITE
-      </span>
-    </div>
-
-    <a  href="/brand-guide" className="ml-0 sm:ml-2 rounded-md bg-[#5fba28] px-5 py-1 mt-1 text-[10px] font-bold text-white transition hover:bg-[#70cc35] ">
-      SWITCH TO BRAND GUIDELINES
-    </a>
-
-  </div>
-</div> */}
+   
 
       {/* Contact / Social Bar */}
       <div className="hidden bg-[#111111] md:block">
@@ -173,7 +153,7 @@ export default function Navbar() {
               CONTACT US
             </a>
 
-            {/* Brand Guide */}
+     
 
             {/* Quote */}
             <button className="rounded-md bg-[#5fba28] px-7 py-3 font-bold text-white transition hover:bg-[#4da51c]">
@@ -186,12 +166,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
     
 <div className="flex items-center gap-3 lg:hidden">
-  {/* <a
-  href="/brand-guide"
-  className="rounded-md border border-[#dcb735] px-3 py-2 text-[9px] font-bold text-[#dcb735] transition hover:bg-[#dcb735] hover:text-white"
->
-  BRAND GUIDE
-</a> */}
+
 
   <button
     onClick={() => setIsMenuOpen(!isMenuOpen)}
